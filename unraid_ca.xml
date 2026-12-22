@@ -36,7 +36,7 @@ OctoEverywhere is the best 3D printing cloud out there! Learn more @ https://oct
   <Category>Cloud: HomeAutomation: Productivity: Tools: Network:Web Network:Proxy Network:Management Status:Stable</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://octoeverywhere.com/img/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/OctoEverywhere/unraid-templates/main/images/unraid_ca-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
